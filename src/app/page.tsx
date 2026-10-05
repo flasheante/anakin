@@ -11,6 +11,7 @@ import { MusicPlayer } from "@/components/music/MusicPlayer";
 import { ShowList } from "@/components/shows/ShowList";
 import { BandIntro } from "@/components/band/BandIntro";
 import { PhotoGrid } from "@/components/photos/PhotoGrid";
+import { VideoGrid } from "@/components/videos/VideoGrid";
 import { SocialLinks } from "@/components/contact/SocialLinks";
 
 function SectionHead({ id, title, href, cta }: { id: string; title: string; href: string; cta: string }) {
@@ -36,6 +37,11 @@ export default function HomePage() {
       <Section labelledBy="home-music">
         <SectionHead id="home-music" title="MÚSICA" href="/music" cta="DISCOGRAFÍA →" />
         {latest && <MusicPlayer release={latest} />}
+      </Section>
+
+      <Section labelledBy="home-videos" className="border-t border-ash">
+        <SectionHead id="home-videos" title="VIDEOS" href="/videos" cta="VER VIDEOS →" />
+        <VideoGrid />
       </Section>
 
       <Section labelledBy="home-shows" className="halftone">
