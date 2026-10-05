@@ -58,3 +58,12 @@ export type Photo = {
   /** Links the photo to a show in shows.ts. */
   showId?: string;
 };
+
+export type Video = {
+  id: string;
+  /** The "v" parameter of the YouTube URL. */
+  youtubeId: string;
+  title: string;
+  year?: number;
+  description?: string;
+};

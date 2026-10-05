@@ -33,6 +33,7 @@ export const site = {
 export const navItems = [
   { href: "/", label: "HOME" },
   { href: "/music", label: "MÚSICA" },
+  { href: "/videos", label: "VIDEOS" },
   { href: "/shows", label: "SHOWS" },
   { href: "/band", label: "BANDA" },
   { href: "/photos", label: "FOTOS" },
