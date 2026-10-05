@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { VT323 } from "next/font/google";
-import { GoogleTagManager } from "@next/third-parties/google";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
-import { gtmId, site } from "@/data/site";
+import { gaId, site } from "@/data/site";
 import { shows } from "@/data/shows";
 import { formatShort, getNextShow } from "@/lib/shows";
 import { musicGroupJsonLd } from "@/lib/jsonld";
@@ -59,7 +59,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 
   return (
     <html lang="es" className={vt323.variable}>
-      {gtmId && <GoogleTagManager gtmId={gtmId} />}
       <body className="page-texture pixel-cursor min-h-dvh">
         <a
           href="#contenido"
@@ -83,6 +82,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <KonamiCode />
         <JsonLd data={musicGroupJsonLd()} />
       </body>
+      {gaId && <GoogleAnalytics gaId={gaId} />}
     </html>
   );
 }

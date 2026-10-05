@@ -46,5 +46,5 @@ export const visitCounter = {
   key: "visits",
 };
 
-/** Google Tag Manager container. Empty string = GTM is not loaded. */
-export const gtmId = process.env.NEXT_PUBLIC_GTM_ID ?? "GTM-TPBP32ZC";
+/** Google Analytics 4 measurement ID (gtag.js). Empty string = analytics is not loaded. */
+export const gaId = process.env.NEXT_PUBLIC_GA_ID ?? "G-XERSTFLBRX";
