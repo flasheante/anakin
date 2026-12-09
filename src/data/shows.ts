@@ -51,12 +51,4 @@ export const shows: Show[] = [
     country: "Argentina",
     bands: ["Raro en Mí"],
   },
-  {
-    id: "2026-12-18-rottem-bar",
-    date: "2026-12-18",
-    venue: "Rottem Bar",
-    city: "Mendoza",
-    country: "Argentina",
-    bands: ["El Héroe Interior"],
-  },
 ];
